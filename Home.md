@@ -10,4 +10,6 @@ This application will let you:
 *  take snapshots
 *  compare snapshots and detect motion 
 *  detect objects inside taken snapshot.
+*  remember detected objects
+*  take an actions on each detected object
 *  control process by using web interface
