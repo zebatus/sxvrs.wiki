@@ -110,7 +110,8 @@ It is possible to save some text logs (For example you can wrtie some details of
 
 ## Usefull examples of actions
 
-1. If you want to take snapshot of the latest detected object, you can write down this action 
+### Save last_object.jpg
+If you want to take snapshot of the latest detected object, you can write down this action 
 
     global:
       ...
