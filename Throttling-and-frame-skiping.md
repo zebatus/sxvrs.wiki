@@ -1,6 +1,6 @@
 ## Throttling and frame skiping
 
-Sometimes it worth not to run motion detection on every single frame comming from camera. For example if you have bunch of different cameras and all of them gives 30 fps, then it can be too much for your system. Moreover, if you don't track fast moving objects, and just want to track people and pets, than then there is no real need for high fps detection. Detection few time per second is totally enought.
+Sometimes it worth not to run motion detection on every single frame comming from camera. For example if you have bunch of different cameras and all of them gives 30 fps, then it can be too much for your system. Moreover, if you don't track fast moving objects, and just want to track people and pets, then there is no real need for high fps detection. Detection few time per second is totally enought.
 
 Here comes the throttling system. There are 3 variables that you can configure: 
 
