@@ -18,3 +18,5 @@ For the current release, this application will let you:
 *  remember detected objects
 *  take an actions on each detected object with remembering if needed.
 *  control all processes by using web interface
+
+![Preview of the detection feature](https://drive.google.com/file/d/1NlwDKhZ4arfTd3VfHma0Y7nmXcAgi5YP/view?usp=sharing)
